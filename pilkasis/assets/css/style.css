@@ -1,0 +1,40 @@
+/* basic reset */
+* { box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg,#1d1f2e,#25274d);
+    color: #fff;
+}
+
+/* utility */
+.error { color: #ff6b6b; margin: 1em 0; }
+.btn-primary,
+.btn-secondary { display: inline-block; padding: .6em 1.2em; border: none; border-radius: 25px; text-decoration: none; color: #fff; cursor: pointer; }
+.btn-primary { background: linear-gradient(90deg,#ff416c,#ff4b2b); }
+.btn-secondary { background: linear-gradient(90deg,#833ab4,#fd1d1d,#fcb045); }
+
+/* login page */
+.login-body { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-container { display: flex; width: 800px; max-width: 90%; background: rgba(0,0,0,.4); border-radius: 15px; overflow: hidden; }
+.login-brand { flex:1; background: linear-gradient(135deg,#ff416c,#1e3c72); color:#fff; padding: 2em; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+.login-brand h1 { margin:0; font-size:2.5em; }
+.login-brand .brand-icon { font-size:3em; margin-top:.5em; }
+.login-form-wrapper { flex:1; padding: 2em; }
+.login-form h2 { margin-top:0; }
+.login-form .form-group { margin-bottom:1rem; }
+.login-form input { width:100%; padding:.8em; border:none; border-radius:8px; }
+.login-form button { width:100%; margin-top:1rem; }
+
+/* dashboard */
+.app-header { background: #25274d; padding: 1em 2em; display:flex; align-items:center; justify-content:space-between; }
+.logo { font-size:2em; font-weight:bold; }
+.main-nav { display:flex; gap:1em; }
+.nav-link { color:#bbb; text-decoration:none; padding:.4em .8em; border-radius:20px; }
+.nav-link.active, .nav-link:hover { background: #ff4b2b; color:#fff; }
+.nav-link.logout { background:#ff6b6b; }
+.dashboard-content { padding:2em; }
+.candidate-list { display:flex; gap:1.5em; flex-wrap:wrap; margin:2em 0; }
+.candidate-card { background: rgba(255,255,255,.1); padding:1.5em; border-radius:12px; width:150px; text-align:center; }
+.candidate-name { font-weight:bold; }
+.actions { margin-top:2em; }
